@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>من نحن</title>
+    <link rel="stylesheet" href="../css/external.css">
+</head>
+<body>
+    <header>
+        <img src="../images/logo.svg" alt="شعار" class="logo">
+        <h2>من نحن</h2>
+    </header>
+
+    <nav>
+        <a href="index.html">
+            <img src="../images/home.png" alt="home">
+            الرئيسية
+        </a>
+        <a href="shop.html">
+            <img src="../images/shop.png" alt="shop">
+            المتجر
+        </a>
+        <a href="offer.html">
+            <img src="../images/Special Offers.png" alt="offer">
+            العروض
+        </a>
+        <a href="gifts.html">
+            <img src="../images/gift.png" alt="gifts">
+            الهدايا
+        </a>
+        <a href="about us.html">
+            <img src="../images/abuot as.png" alt="about">
+            من نحن
+        </a>
+        <a href="../html/Contact us.html">
+            <img src="../images/Contact us.png" alt="Contact us">
+            تواصل معنا
+        </a>
+    </nav>
+
+    <div class="about-section">
+        <div class="about">
+            <h1>من نحن</h1>
+            <p id="speake">موقع موسيقاتي هو متجر متخصص في عالم الموسيقى، نسعى لتقديم أفضل الآلات الموسيقية لعشاق الموسيق في كل مكان.
+            هدفنا توفير تجربة تسوق سهلة ومريحة مع منتجات عىالية الجودة بأسعار مناسبة.</p>
+         <button class="speak_btn" onclick="speakText()">حول النص الى صوت</button>
+           <script>
+             function speakText() {
+                let text = document.getElementById("speake").innerText;
+                let utterance = new SpeechSynthesisUtterance(text);
+                    utterance.lang = 'ar-SA';
+                    window.speechSynthesis.speak(utterance);
+        }
+  </script>
+
+        </div>
+        <br>
+    </div>
+
+    <h2 class="instruments-title">فريق العمل</h2>
+
+    <div class="products">
+        <div class="product">
+            <h3>فادي </h3>
+            <p class="job-title"> مدير المتجر</p>
+            <p>يشرف على جميع عمليات المتجر ويقود الفريق نحو تقديم أفضل تجربة للعملاء.</p>
+        </div>
+        <div class="product">
+            <h3>ابراهيم ابو طبنجة</h3>
+            <p class="job-title"> مسؤول التوصيل</p>
+            <p>يتولى توصيل الالات الموسيقية لباب المنزل بأمان وسرعة.</p>
+        </div>
+        <div class="product">
+            <h3>نور الدين الشبول</h3>
+            <p class="job-title"> مسؤول التغليف</p>
+            <p>يتأكد من تغليف الآلات بشكل محكم لضمان وصولها سليمة.</p>
+        </div>
+        <div class="product">
+            <h3>عبدالله ابو زريق</h3>
+            <p class="job-title"> المحاسب</p>
+            <p>يدير الشؤون المالية للمتجر ويتابع الفواتير والمدفوعات.</p>
+        </div>
+    </div>
+
+    <h2 class="instruments-title">أشهر الآلات الموسيقية</h2>
+
+    <div class="products">
+        <div class="product">
+            <img src="../images/oud.png" alt="عود">
+            <h3>العود</h3>
+            <p>آلة وترية عربية أصيلة تعتبر من أقدم الآلات الموسيقية في العالم.</p>
+        </div>
+        <div class="product">
+            <img src="../images/piano.png" alt="بيانو">
+            <h3>البيانو</h3>
+            <p>آلة موسيقية كلاسيكية تستخدم في جميع أنواع الموسيقى حول العالم.</p>
+        </div>
+        <div class="product">
+            <img src="../images/Org.png" alt="أورغ">
+            <h3>الأورغ</h3>
+            <p>آلة موسيقية إلكترونية تحاكي أصوات البيانو والآلات الأخرى.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="social">
+            <a href="https://www.instagram.com/mosiqati/">
+                <img src="../images/insta.png" alt="Instagram">
+            </a>
+            <a href="https://www.facebook.com/mosiqati?locale=ar_AR">
+                <img src="../images/face.png" alt="Facebook">
+            </a>
+            <a href="https://x.com/home">
+                <img src="../images/x.png" alt="Twitter">
+            </a>
+        </div>
+        <p>جميع الحقوق محفوظة لدى متجر موسيقاتي @</p>
+    </footer>
+
+</body>
+</html>

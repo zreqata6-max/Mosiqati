@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>تواصل معنا</title>
+    <link rel="stylesheet" href="../css/external.css">
+</head>
+<body>
+    <header>
+        <img src="../images/logo.svg" alt="شعار" class="logo">
+        <h2>تواصل معنا</h2>
+    </header>
+
+    <nav>
+        <a href="index.html">
+            <img src="../images/home.png" alt="home">
+            الرئيسية
+        </a>
+        <a href="shop.html">
+            <img src="../images/shop.png" alt="shop">
+            المتجر
+        </a>
+        <a href="offer.html">
+            <img src="../images/Special Offers.png" alt="offer">
+            العروض
+        </a>
+        <a href="gifts.html">
+            <img src="../images/gift.png" alt="gifts">
+            الهدايا
+        </a>
+        <a href="about us.html">
+            <img src="../images/abuot as.png" alt="about">
+            من نحن
+        </a>
+        <a href="../html/Contact us.html">
+            <img src="../images/Contact us.png" alt="Contact us">
+            تواصل معنا
+        </a>
+    </nav>
+
+    <div class="contact-section">
+
+        <div class="contact-form">
+            <h2>أرسل لنا رسالة</h2>
+            <input type="text" id="name" placeholder="الاسم" class="contact-input">
+            <input type="email" id="email" placeholder="البريد الإلكتروني" class="contact-input">
+            <textarea id="message" placeholder="رسالتك..." class="contact-textarea"></textarea>
+            <button class="buy-btn" onclick="sendMessage()">إرسال</button>
+        </div>
+
+        <div class="contact-info">
+            <h2>معلومات التواصل</h2>
+            <p>📞 رقم الهاتف: 962 0777777777+</p>
+            <p>📧 البريد الإلكتروني: mosiqati@gmail.com</p>
+
+            <h3>تابعنا على</h3>
+            <div class="social-contact">
+                <a href="https://www.instagram.com/mosiqati/">
+                    <img src="../images/insta.png" alt="Instagram">
+                    Instagram
+                </a>
+                <a href="https://www.facebook.com/mosiqati">
+                    <img src="../images/face.png" alt="Facebook">
+                    Facebook
+                </a>
+                <a href="https://x.com/home">
+                    <img src="../images/x.png" alt="Twitter">
+                    Twitter
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="social">
+            <a href="https://www.instagram.com/mosiqati/">
+                <img src="../images/insta.png" alt="Instagram">
+            </a>
+            <a href="https://www.facebook.com/mosiqati">
+                <img src="../images/face.png" alt="Facebook">
+            </a>
+            <a href="https://x.com/home">
+                <img src="../images/x.png" alt="Twitter">
+            </a>
+        </div>
+        <p>جميع الحقوق محفوظة لدى متجر موسيقاتي @</p>
+    </footer>
+
+    <script>
+        function sendMessage() {
+            const name = document.querySelector('#name').value.trim();
+            const email = document.querySelector('#email').value.trim();
+            const message = document.querySelector('#message').value.trim();
+
+            if (name === '' || email === '' || message === '') {
+                alert('⚠️ الرجاء تعبئة جميع الخانات!');
+                return;
+            }
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                alert(' البريد الإلكتروني غير صحيح');
+                return;
+            }
+
+            alert(' تم إرسال رسالتك بنجاح سنتواصل معك قريبا ');
+        }
+    </script>
+
+</body>
+</html>
